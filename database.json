@@ -1,0 +1,33 @@
+{
+  "accounts": [
+    {
+      "id": 1,
+      "category": "test",
+      "credentials": "test@mail.com:pass123",
+      "tier": "free",
+      "used": false
+    }
+  ],
+  "categories": {
+    "crunchyroll": {
+      "free": 0,
+      "premium": 0,
+      "restricted": false
+    },
+    "netflix": {
+      "free": 0,
+      "premium": 0,
+      "restricted": true
+    },
+    "spotify": {
+      "free": 0,
+      "premium": 0,
+      "restricted": false
+    },
+    "Netflix": {
+      "free": 0,
+      "premium": 0,
+      "restricted": false
+    }
+  }
+}

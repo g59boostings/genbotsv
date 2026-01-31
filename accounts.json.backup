@@ -1,0 +1,61 @@
+{
+  "accounts": [],
+  "categories": {
+    "crunchyroll": {
+      "free": 0,
+      "premium": 0,
+      "description": "Anime Streaming",
+      "restricted": false,
+      "defaultTier": "free"
+    },
+    "netflix": {
+      "free": 0,
+      "premium": 0,
+      "description": "Netflix Premium",
+      "restricted": true,
+      "defaultTier": "premium"
+    },
+    "spotify": {
+      "free": 0,
+      "premium": 0,
+      "description": "Spotify Premium",
+      "restricted": false,
+      "defaultTier": "free"
+    },
+    "steam": {
+      "free": 0,
+      "premium": 0,
+      "description": "Steam Games",
+      "restricted": false,
+      "defaultTier": "free"
+    },
+    "hulu": {
+      "free": 0,
+      "premium": 0,
+      "description": "Hulu Premium",
+      "restricted": true,
+      "defaultTier": "premium"
+    },
+    "disneyplus": {
+      "free": 0,
+      "premium": 0,
+      "description": "Disney+",
+      "restricted": true,
+      "defaultTier": "premium"
+    },
+    "minecraft": {
+      "free": 0,
+      "premium": 0,
+      "description": "Minecraft",
+      "restricted": false,
+      "defaultTier": "free"
+    },
+    "origin": {
+      "free": 0,
+      "premium": 0,
+      "description": "EA Origin",
+      "restricted": false,
+      "defaultTier": "free"
+    }
+  }
+}
